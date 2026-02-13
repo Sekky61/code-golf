@@ -82,3 +82,11 @@ Run tests in watch mode:
 ```bash
 bun run test:watch
 ```
+
+Create a new round file from the template:
+
+```bash
+bun run new-round
+```
+
+The script asks for a file name (inside `src/`) and a function name, then copies `src/round_1.ts` to the new file and updates the function name.
